@@ -20,14 +20,16 @@
                 class="absolute left-0 w-56 mt-2 origin-top-right bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 z-50">
                 <div class="py-1" role="menu" aria-orientation="vertical" aria-labelledby="menu-button">
 
-                    <a href="{{ route('admin.brisol.incidents.index') }}"
-                        class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">
-                        BRISolution
+                    <a href="{{ route('admin.brisol.incidents.index') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">
+                        BRI Solution
+                    </a>
+                    
+                    <a href="{{ route('admin.brisol.foundation.index') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">
+                        Foundation
                     </a>
 
-                    <a href="{{ route('admin.brisol.foundation.index') }}"
-                        class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">
-                        Foundation
+                    <a href="{{ route('admin.brisol.monthly-target.index') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">
+                        Monthly Target
                     </a>
                 </div>
             </div>

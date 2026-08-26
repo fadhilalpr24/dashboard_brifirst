@@ -102,19 +102,20 @@
                     </li>
 
                     <li class="nav-link mb-6 @if (request()->routeIs('brisol.*')) active @endif"
-                        data-tippy-content="BRISOL">
+                        data-tippy-content="BRI Solution">
                         <a href="{{ route('brisol.service-ci') }}" class="icon-link">
                             <i class='bx bx-stats icon'></i>
-                            <span class="text nav-text"> BRISOL </span>
+                            <span class="text nav-text"> BRI Solution </span>
                         </a>
                     </li>
                 </ul>
             </div>
             <div class="bottom-content">
-                <li class="">
+                <li class="nav-link mb-6 @if (request()->routeIs('brisol.*')) active @endif"
+                        data-tippy-content="Admin">
                     <a href="{{ route('login') }}">
                         <i class='bx bx-user icon'></i>
-                        <span class="text nav-text"> ADMIN </span>
+                        <span class="text nav-text"> Admin </span>
                     </a>
                 </li>
             </div>

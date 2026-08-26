@@ -109,9 +109,11 @@ class BranchController extends Controller
                 'branch_name' => 'required|string|max:255',
                 'level_uker' => 'required|in:AIW,BRI UNIT,Campus,Kanpus,KC,KCP,KK,Regional Office',
                 'uker_induk_wilayah_code' => 'required|max:4',
-                'kanwil_name' => 'required|string|max:255',
+                // 'kanwil_name' => 'required|string|max:255',
+                'kanwil_name' => 'required|max:255',
                 'uker_induk_kc' => 'required|max:4',
-                'sbo' => 'required|string|in:SBO,NON SBO',
+                // 'sbo' => 'required|string|in:SBO,NON SBO',
+                'sbo' => 'required|in:SBO,NON SBO',
                 'is_active' => 'required|boolean',
             ]);
 

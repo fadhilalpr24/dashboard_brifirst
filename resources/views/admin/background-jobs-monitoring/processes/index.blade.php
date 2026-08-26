@@ -23,6 +23,10 @@
                         class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">
                         Background Jobs
                     </a>
+                    <a href="{{ route('admin.background-jobs-monitoring.processes.index') }}"
+                        class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">
+                        Jobs Name
+                    </a>
                 </div>
             </div>
         </div>

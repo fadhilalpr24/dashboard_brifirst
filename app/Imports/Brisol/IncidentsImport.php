@@ -35,7 +35,7 @@ class IncidentsImport implements ToCollection, WithHeadingRow
     private function modelArray(array $row)
     {
 
-        $branchCode = $this->extractBranchCode($row['detailed_decription']);
+        $branchCode = $this->extractBranchCode($row['site']);
         $branchId = $this->getBranchIdByCode($branchCode);
 
         return [
@@ -94,14 +94,16 @@ class IncidentsImport implements ToCollection, WithHeadingRow
         return null;
     }
 
-    public function extractBranchCode($detailedDescription)
-    {
-        // Ekstrak kode cabang dari detailed_description
-        if (preg_match('/Code Branch:\s*(\d{4})/', $detailedDescription, $matches)) {
-            return $matches[1];
-        }
-        return null;
+    
+    public function extractBranchCode($site)
+{
+    // Ekstrak 4 digit terakhir dari kode branch
+    if (preg_match('/^\d*(\d{4})\s*--/', $site, $matches)) {
+        return $matches[1];
     }
+
+    return null;
+}
 
     private function getBranchIdByCode($branchCode)
     {
@@ -118,9 +120,4 @@ class IncidentsImport implements ToCollection, WithHeadingRow
     /**
      * @return int
      */
-    // heading
-    // public function headingRow(): int
-    // {
-    //     return 4;
-    // }
 }
